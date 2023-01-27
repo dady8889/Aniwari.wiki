@@ -1,4 +1,4 @@
-Searching is provided as a best-effort service, and sometimes it is necessary for the user to alter it manually.
+**Searching** is provided as a **best-effort** service, and sometimes it is necessary for the user to alter it manually.
 
 Often, one of the following scenarios happens:
 - Anime episode gets postponed
@@ -6,13 +6,12 @@ Often, one of the following scenarios happens:
 - Anime is split into parts and breaks the number sequence
 - Anime changed the schedule day/time
 
-There is no API that can perfectly match the name of anime and episode into what people name their torrents.
+There is no API that can perfectly match the name of anime and episode into what people name their torrents.  
 Therefore, Aniwari provides a way for the user to edit for what they search using a **search string**.
 
 You can edit the search string for any anime in your watchlist by clicking on the `Edit` button near the title.
 
 We will showcase this feature on an example.
-
 ## Example - Danmachi S4
 
 - Danmachi S4 had been split into 2 parts.
@@ -33,6 +32,8 @@ To fix the sequence issue, Aniwari understands the following syntax: `Dungeon ni
 Which means: `Add 11 to the current episode`.
 
 Now, if we search for episode 1 of Danmachi S4 Part 2, it will search for `Dungeon ni Deai 12`.
+
+![searchstring_danmachi](https://user-images.githubusercontent.com/5238573/215181439-f1df45cc-8db9-4d72-a923-a2b706c48542.gif)
 
 ## Search string syntax
 
