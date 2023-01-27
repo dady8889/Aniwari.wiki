@@ -23,3 +23,6 @@
 ## Why did you create this in C# when you could use JS/TS like everyone else?
 - I am programming professionally in C#.
 - I wanted to make something new using the newest technologies.
+
+## What features are you planning to add?
+See [Future work](https://github.com/dady8889/Aniwari/issues/2).
