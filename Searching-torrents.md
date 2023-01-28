@@ -25,13 +25,13 @@ This is basically the worst case scenario - Aniwari won't be able to search for 
 Aniwari will set the default search string for this anime as: `Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Fuka Shou - Yakusai-hen @ep`  
 Where `@ep` is a placeholder for the episode, padded with zeros (e.g. `01`, `02`, ...)
 
-To fix the naming issue, we will set the search string to: `Dungeon ni Deai @ep`  
+To fix the naming issue, we will set the search string to: `Dungeon ni Deai S4 @ep`  
 However, we still have issue with the episode's sequence.
 
-To fix the sequence issue, Aniwari understands the following syntax: `Dungeon ni Deai @ep+11`  
+To fix the sequence issue, Aniwari understands the following syntax: `Dungeon ni Deai S4 @ep+11`  
 Which means: `Add 11 to the current episode`.
 
-Now, if we search for episode 1 of Danmachi S4 Part 2, it will search for `Dungeon ni Deai 12`.
+Now, if we search for episode 1 of Danmachi S4 Part 2, it will search for `Dungeon ni Deai S4 12`.
 
 ![searchstring_danmachi](https://user-images.githubusercontent.com/5238573/215181439-f1df45cc-8db9-4d72-a923-a2b706c48542.gif)
 
