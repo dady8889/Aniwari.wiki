@@ -11,7 +11,9 @@ Therefore, Aniwari provides a way for the user to edit for what they search usin
 
 You can edit the search string for any anime in your watchlist by clicking on the `Edit` button near the title.
 
-We will showcase this feature on an example.
+This feature is explained on the following example.
+
+
 ## Example - Danmachi S4
 
 - Danmachi S4 had been split into 2 parts.
