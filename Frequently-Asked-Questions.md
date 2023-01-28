@@ -1,6 +1,5 @@
 ##  Will you support Linux/MacOS/Android/iOS... ?
-- Currently, I use only Windows so I don't have the motivation and time to support other platforms.
-- Using MAUI, it is possible to support MacOS but you need to have a MacOS development environment (which I currently don't have).
+- Using MAUI, it is possible to support MacOS but you need to have a MacOS development environment.
 - MAUI doesn't support Linux right now at all.
 - Android version is technically possible, however, it is not a priority and it would need a substantial amount of work.
 
