@@ -35,7 +35,7 @@ Which means: `Add 11 to the current episode`.
 
 Now, if we search for episode 1 of Danmachi S4 Part 2, it will search for `Dungeon ni Deai S4 12`.
 
-![searchstring_danmachi](https://user-images.githubusercontent.com/5238573/215181439-f1df45cc-8db9-4d72-a923-a2b706c48542.gif)
+![searchstring_danmachi](https://user-images.githubusercontent.com/5238573/215286985-f21d320e-9462-4eac-992e-ca60072b500f.gif)
 
 ## Search string syntax
 
@@ -53,5 +53,5 @@ This feature is also used for user preferences, such as screen resolution, encod
 
 ### Examples
 `SubsPlease Dungeon ni Deai @ep+11 1080p`  
-`Urusei Yatsura HEVC 720p`
+`Urusei Yatsura @ep HEVC 720p`
 
