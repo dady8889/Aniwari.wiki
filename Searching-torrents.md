@@ -20,9 +20,9 @@ This feature is explained on the following example.
 - Part 1 had 11 episodes.
 - The english name for Danmachi is `Is It Wrong to Try to Pick Up Girls in a Dungeon? IV Part 2`.
 - The romanized (also known as default on MAL) name is `Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Fuka Shou - Yakusai-hen`.
-- The name on Nyaa is `Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka - Familia Myth IV Part 2`
+- The name on Nyaa is `Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka S4`
 
-This is basically the worst case scenario - Aniwari won't be able to search for this anime because the default name from MAL is different than what people name it on Nyaa. In addition, some torrents ignore that the season has been split into two parts and continue the number sequence (i.e. the first episode of part 2 is EP12)
+This is basically the worst case scenario - Aniwari won't be able to search for this anime because the default name from MAL is different than what people name it on Nyaa. In addition, some torrents ignore that the season has been split into two parts and continue the number sequence (i.e. the first episode of part 2 is EP12).
 
 Aniwari will set the default search string for this anime as: `Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Fuka Shou - Yakusai-hen @ep`  
 Where `@ep` is a placeholder for the episode, padded with zeros (e.g. `01`, `02`, ...)
